@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Mohamed Ben Makhlouf's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 5, Total Commits  (last year) : 2585, Total PRs: 676, Total Issues: 49, Contributed to (last year): 12</desc>
+        <desc id="descId">Total Stars Earned: 5, Total Commits  (last year) : 2607, Total PRs: 676, Total Issues: 49, Contributed to (last year): 12</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 89.34025517254558;
+        stroke-dashoffset: 89.3375939962566;
       }
     }
   
